@@ -1,1 +1,0 @@
-# Generación de datos a priori
