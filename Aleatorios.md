@@ -4,10 +4,10 @@
 
 Se instala la dependencia de NPM "FakerJS" con `npm install @faker-js/faker --save-dev`.
 
-| Schema  | Generación | 
+| Function  | Generación | 
 |---------|------------|
-| Company | name:      |
-
+| Company | {name: faker.company.name(),url: faker.internet.url(),description: faker.lorem.paragraphs(500),short_description:faker.lorem.paragraphs(1)}      |
+| User | {first_name: faker.name.firstName(faker.helpers.arrayElement(['female','male'])),last_name: faker.name.lastName(),email: faker.internet.email(first_name,last_name),password: faker.internet.password(10)}      |
 
 ### Uso de datos
 
