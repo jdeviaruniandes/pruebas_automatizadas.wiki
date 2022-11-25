@@ -7,4 +7,4 @@
 | Johnattan Devia    |
 | Juan Ramirez       |
 
-### [Integrantes del grupo](https://github.com/jdeviaruniandes/pruebas_automatizadas/wiki/Generaci%C3%B3n-de-datos)
+#### [Generación de pruebas](https://github.com/jdeviaruniandes/pruebas_automatizadas/wiki/Generaci%C3%B3n-de-datos)
