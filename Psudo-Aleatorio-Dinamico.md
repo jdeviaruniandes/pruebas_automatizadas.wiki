@@ -1,0 +1,69 @@
+## Pseudo aleatorios dinamicos
+
+### Generación de datos
+
+Se instala la dependencia de NPM "mockaroo" con `npm install mockaroo`, debido a las diversas. Se generaron diferentes accesos para el llamado de los endpoints a partir de las necesidades de las pruebas:
+
+| Schema     | Generación                                                                                     | ApiKey   | 
+|------------|------------------------------------------------------------------------------------------------|----------|
+| Companies  | name: "Company Name", url: "URL", description: "Paragraphs[500,1000]"                          | 0e9f1540 |
+
+
+### Uso de datos
+
+Se hace el llamado a los archivos que contentgan los datos necesarios para probar, ejemplo:
+
+```jsx
+const Mockaroo = require('mockaroo');
+const apiClient = new Mockaroo.Client({apiKey: "0e9f1540"});
+
+let companies = null
+let users = null
+const amount = 100
+
+async function getUsers() {
+    if (!users){
+        users = await apiClient.generate({
+            count: amount,
+            schema: 'Users'
+        })
+    }
+
+    return users
+}
+
+async function getCompanies() {
+    if (!companies){
+        companies = await apiClient.generate({
+            count: amount,
+            schema: 'Companies'
+        })
+    }
+
+    return companies
+}
+```
+Se hacen cambios en el APIkey y en el schema diseñado, se hace una verificación para solo llamar una vez el API por ejecución del archivo.
+
+Se mantiene para la obtenición de un dato individual la aleatoriedad:
+```jsx
+const user = users[Math.floor(Math.random() * users.length)];
+// user.email;
+// user.password;
+// (...)
+```
+
+### Escenarios realizados
+
+| ID  | Escenarios de prueba                                                                                                                                      | Generación de datos                                                                                                                    |
+|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| E41 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por un titulo del website, verificar el cambio en la página principal. | Se utiliza el titulo de un website generado por el API campo "name"                                                                    |
+| E42 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por uno de al menos 500 caracteres de largo                            | Se utiliza como contenido la descripción de la compañia generado por el API                                                            |
+| E43 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal.                                                 | Se utiliza como label del menú el campo "name" y como url el campo "url" de  la información generada por el API                        |
+| E44 | Iniciar sesión como administrador, ir al administrador general y cambiar o agregar el titulo al twitter card                                              | Se utiliza como titulo el "name" de companies y como descripción "short_description" de companies generadas por el API                 |
+| E45 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal con url tipo correo                              | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por el API                           |
+| E46 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú con un label de al menos 500 carácteres de largo                   | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por el API                      |
+| E47 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario.                                                | Se utiliza como label del menú el campo "name" y como url el campo "url" de la compañias generadas por el API                          |
+| E48 | Iniciar sesión como administrador, ir al administrador de navegación secundaria y agregar un menú con un label de al menos 500 carácteres de largo        | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por el API                      |
+| E49 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario con url tipo correo                             | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por el API                           |
+| E50 | Iniciar sesión como administrador, ir al administrador general y cambiamos el metadatos de titulo y descripción en metatitle.                             | Se utiliza como titulo del meta el campo "name" y como descripción el campo "short_description"  de las compañias generadas por el API |
