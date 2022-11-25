@@ -2,7 +2,7 @@
 
 ### Generación de datos
 
-Se generaron archivos .json por medio de Mockaroo, el archivo generado se encuentra en la carpeta [datastores](https://github.com/jdeviaruniandes/pruebas_automatizadas/datastore) del reposotorio.
+Se generaron archivos .json por medio de Mockaroo, el archivo generado se encuentra en la carpeta [datastores](https://github.com/jdeviaruniandes/pruebas_automatizadas/tree/main/datastore) del reposotorio.
 
 Los archivos generados con su respectiva estructura generada son:
 
