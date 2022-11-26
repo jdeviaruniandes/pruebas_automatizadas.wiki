@@ -69,4 +69,4 @@ const title = faker.name.jobTitle()
 | E98 | Como usuario administrador ingreso un titulo menor a 255 caracteres y una descripcion de una sola palabra mayor con mas de 255 caracteres| Se utilizan los metodos faker.lorem.sentence() para generar titulo y faker.random.alphaNumeric(1000) para la descripción  |
 | E99 | Como usuario administrador edito un post dejando titulo vacio y una descripcion de un parrafo | Se utilizan el método faker.lorem.paragraph() para la descripción  |
 | E100 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por uno mayor a 255 caracteres | Se utilizan el método faker.random.alphaNumeric(256) para generar nombre  |
-| E100 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por un palabra menor a 255 caracteres| Se utilizan el método faker.random.word() para generar nombre  |
+| E101 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por un palabra menor a 255 caracteres| Se utilizan el método faker.random.word() para generar nombre  |
