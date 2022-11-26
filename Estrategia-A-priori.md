@@ -10,8 +10,7 @@ Los archivos generados con su respectiva estructura generada son:
 |----------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | users.json     | {first_name:string, last_name:string, email:string, password:string} | first_name: "First Name", last_name: "Last Name", email: "Email Address", password: "Password" |
 | companies.json | {name:string, url:string, description:string}                        | name: "Company Name", url: "URL", description: "Paragraphs[500,1000]"                          |
-
-
+| profile.json | {user_name:string, bio_short:string, bio_large:string, number:int}               | user_name: "User Name", bio short: "10 words", bio_large: "30 words", number: "[from 1000000000 to 100000000000]"                          |
 ### Uso de datos
 
 Se hace el llamado a los archivos que contentgan los datos necesarios para probar, ejemplo:
