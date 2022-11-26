@@ -43,7 +43,7 @@ const user = getUser()
 ```
 También se hace uso de Faker de manera individual sin seguir un esquema para obtener un dato particular:
 ```jsx
-const title = faker.faker.name.jobTitle()
+const title = faker.name.jobTitle()
 ```
 ### Escenarios realizados
 
