@@ -41,7 +41,10 @@ const user = getUser()
 // user.password;
 // (...)
 ```
-
+También se hace uso de Faker de manera individual sin seguir un esquema para obtener un dato particular:
+```jsx
+const title = faker.faker.name.jobTitle()
+```
 ### Escenarios realizados
 
 | ID  | Escenarios de prueba                                                                                                                                      | Generación de datos                                                                                                                    |
