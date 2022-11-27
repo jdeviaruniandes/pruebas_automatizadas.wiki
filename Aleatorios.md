@@ -90,11 +90,11 @@ const title = faker.name.jobTitle()
 | E75 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el faker.datatype.number({min:1000000000, max:10000000000}) generado por faker como campo user-password                              |
 | E76 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el faker.lorem.word() generado por faker como campo user-website                            |
 | E77 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
-| E78 | Como usuario administrador creo un Tag con description datos menores a 255 | se utiliza aker.name.jobTitle() y faker.name.jobType() para generar titulo y descripción respectivamente |
-| E79 | tag | 
-| E80 | tag | 
-| E81 | tag | 
-| E82 | tag | 
-| E83 | tag | 
-| E84 | tag |  
-| E85 | tag | 
+| E78 | Como usuario administrador creo un Tag con description datos menores a 255 | Se utiliza faker.name.jobTitle() y faker.name.jobType() para generar titulo y descripción respectivamente |
+| E79 | Como usuario administrador edito un tag con description datos menores a 255 |Se utiliza faker.name.jobTitle() y faker.name.jobType() para generar titulo y descripción respectivamente|
+| E80 | Como usuario administrador creo un tag con description con datos numericos y luego se elimina | Se utiliza faker.random.numeric(15) y faker.random.numeric(15) para generar titulo y descripción respectivamente |
+| E81 | Como usuario administrador creo un Tag con titulo igual a 192 caracteres | Se utiliza faker.random.alphaNumeric(192) y faker.random.paragraph() para generar titulo y descripción respectivamente|
+| E82 | Como usuario administrador creo un Tag con titulo exactamente igual a 191 caracteres |Se utiliza faker.random.alphaNumeric(191) y faker.random.paragraph() para generar titulo y descripción respectivamente |
+| E83 | E83 Como usuario administrador creo un Tag con una descripcion de 500 caracteres | Se utiliza faker.lorem.sentence() y faker.random.alphaNumeric(500) para generar titulo y descripción respectivamente |
+| E84 | Como usuario administrador creo un Tag con un formato de color en Hexadecimal valido |  Se utiliza faker.lorem.sentence(), faker.lorem.paragraph() y faker.color.rgb({ prefix: "" }) para generar titulo, descripción y color respectivamente|
+| E85 | Como usuario administrador creo un Tag con un formato de color en un formato no valido | Se utiliza faker.lorem.sentence(), faker.lorem.paragraph() y faker.color.human() mas un caracter de "/" al inicio para generar titulo, descripción y color respectivamente|
