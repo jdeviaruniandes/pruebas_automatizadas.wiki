@@ -87,8 +87,8 @@ const user = users[Math.floor(Math.random() * users.length)];
 | E113 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el number generado por el API como campo user-password                              |
 | E114 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el user_name generado por el API como campo user-website                            |
 | E115 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el user_name generado por el API como campo user-name                               |
-| E116 | tag |
-| E117 | tag |
-| E118 | tag |
-| E119 | tag |
-| E120 | tag |
+| E116 | Como usuario administrador creo un Tag con description datos menores a 255 | Se utiliza title y description generados por la API para el titulo y la descripción respectivamente|
+| E117 | Como usuario administrador creo un Tag con titulo igual a 192 caracteres| Se utlizar long_text y se recorta a 192 caracteres y description ambos datos traidos API para titulo y descripción  |
+| E118 | Como usuario administrador creo un Tag con titulo exactamente igual a 191 caracteres | Se utlizar long_text y se recorta a 191 caracteres y description ambos datos traidos API para titulo y descripción  |
+| E119 | Como usuario administrador creo un Tag con una descripcion de 500 caracteres |Se utiliza title  y long_text recortado a 500 caracteres de la API para llenar titulo y descripción  |
+| E120 | Como usuario administrador creo un Tag con un formato de color en Hexadecimal valido | Se utiliza title, description, color de API para llenar titulo descripción y color, en color se elimina el caracter #|
