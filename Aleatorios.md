@@ -69,35 +69,32 @@ const title = faker.name.jobTitle()
 | E54 | Iniciar sesión como administrador, crear una pagina, insertar titulo mayor a 255 caracteres, descripcion, publicar ahora mismo | Se utiliza el titulo de una sentence generado por faker con 256 caracteres para el campo "title" y paragraph generado por faker para el campo "description" |
 | E55 | Iniciar sesión como administrador, editar una pagina, insertar titulo menor a 255 caracteres y la publico | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
 | E56 | Iniciar sesión como administrador, editar una pagina, insertar titulo mayor a 255 caracteres y la publico | Se utiliza el titulo de una sentence generado por faker con 256 caracteres para el campo "title" y paragraph generado por faker para el campo "description"  |
-| E57 | post |
-| E58 | post |
-| E59 | post |
-| E60 | post |
-| E61 | post |
-| E62 | post |
-| E63 | post |
-| E64 | post |
-| E65 | post |
-| E66 | post |
-| E67 | post |
-| E91 | Como usuario administrador creo un post con un titulo y descripción con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
-| E92 | Como usuario administrador edito un post publicado con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
-| E93 | Como usuario administrador creo un post con un titulo mayor a 255 caracteres | Se utilizan los metodos faker.lorem.sentence(100) para generar titulo y faker.lorem.paragraph() para la descripción  |
-| E94 | Como usuario administrador ingreso un titulo menor a 255, luego uno de 256 caracteres e intento publicar post | Se utilizan los metodos faker.lorem.word(5) para generar un titulo corto, faker.random.alphaNumeric(256) para generar un titulo largo y faker.lorem.paragraph(10) para la descripción  |
-| E95 | Como usuario administrador ingreso un titulo menor a 255 lo guardo como borrador, luego entro e ingreso un titulo de 255 caracteres e intento publicar post | Se utilizan los metodos faker.lorem.word(5) para generar un titulo corto, faker.random.alphaNumeric(255) para generar un titulo largo y faker.lorem.paragraph(10) para la descripción  |
-| E96 | Como usuario administrador ingreso un titulo en formato json e intento publicar post | se crea un objeto json de tres propiedades usando el metodo faker.random.alphaNumeric() usando los valores 6 para propiedad 1,  3 propiedad 2 y 7 propiedad 3 |
-| E97 | Como usuario administrador ingreso un titulo vacio y una description 10 lineas e intento publicar post | Se utilizan el metodo faker.lorem.paragraph(10) para la descripción  |
-| E98 | Como usuario administrador ingreso un titulo menor a 255 caracteres y una descripcion de una sola palabra mayor con mas de 255 caracteres| Se utilizan los metodos faker.lorem.sentence() para generar titulo y faker.random.alphaNumeric(1000) para la descripción  |
-| E99 | Como usuario administrador edito un post dejando titulo vacio y una descripcion de un parrafo | Se utilizan el método faker.lorem.paragraph() para la descripción  |
-| E100 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por uno mayor a 255 caracteres | Se utilizan el método faker.random.alphaNumeric(256) para generar nombre  |
-| E101 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por un palabra menor a 255 caracteres| Se utilizan el método faker.random.word() para generar nombre  |
-| E102 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, guardar cambios y verificar que se haya guardado                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
-| E103 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, actualizar la página y verificar que no hayan cambios                        | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
-| E104 | Iniciar sesión como administrador, ir a perfil y cambiar la biografia con menos de 200 caracteres, guardar cambios y verificar que se haya guardado       | Se utiliza el faker.lorem.words(10) generado por faker como campo user-bio                                |        
-| E105 | Iniciar sesión como administrador, ir a perfil y cambiar la biografia con más de 200 caracteres, intentar guardar cambios y comprobar el error            | Se utiliza el faker.lorem.words(30) generado por faker como campo user-bio                                |
-| E106 | Iniciar sesión como administrador, ir a perfil y cambiar la contraseña por una de menos de 10 caracteres, intentar guardar cambios y comprobar el error   | Se utiliza el faker.word.adjective(5) generado por faker como campo user-password                            |
-| E107 | Iniciar sesión como administrador, ir a perfil y cambiar el correo por un dato invalido comprobando el error.                                             | Se utiliza el faker.lorem.word() generado por faker como campo user-email                              |
-| E108 | Iniciar sesión como administrador, ir al perfil y cambiar la locación por un dato con más de 200 caracteres, comprobar el error.                          | Se utiliza el faker.lorem.words(30)  generado por faker como campo user-location                           |
-| E109 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el faker.datatype.number({min:1000000000, max:10000000000}) generado por faker como campo user-password                              |
-| E110 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el faker.lorem.word() generado por faker como campo user-website                            |
-| E111 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
+| E57 | Como usuario administrador creo un post con un titulo y descripción con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
+| E58 | Como usuario administrador edito un post publicado con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
+| E59 | Como usuario administrador creo un post con un titulo mayor a 255 caracteres | Se utilizan los metodos faker.lorem.sentence(100) para generar titulo y faker.lorem.paragraph() para la descripción  |
+| E60 | Como usuario administrador ingreso un titulo menor a 255, luego uno de 256 caracteres e intento publicar post | Se utilizan los metodos faker.lorem.word(5) para generar un titulo corto, faker.random.alphaNumeric(256) para generar un titulo largo y faker.lorem.paragraph(10) para la descripción  |
+| E61 | Como usuario administrador ingreso un titulo menor a 255 lo guardo como borrador, luego entro e ingreso un titulo de 255 caracteres e intento publicar post | Se utilizan los metodos faker.lorem.word(5) para generar un titulo corto, faker.random.alphaNumeric(255) para generar un titulo largo y faker.lorem.paragraph(10) para la descripción  |
+| E62 | Como usuario administrador ingreso un titulo en formato json e intento publicar post | se crea un objeto json de tres propiedades usando el metodo faker.random.alphaNumeric() usando los valores 6 para propiedad 1,  3 propiedad 2 y 7 propiedad 3 |
+| E63 | Como usuario administrador ingreso un titulo vacio y una description 10 lineas e intento publicar post | Se utilizan el metodo faker.lorem.paragraph(10) para la descripción  |
+| E64 | Como usuario administrador ingreso un titulo menor a 255 caracteres y una descripcion de una sola palabra mayor con mas de 255 caracteres| Se utilizan los metodos faker.lorem.sentence() para generar titulo y faker.random.alphaNumeric(1000) para la descripción  |
+| E65 | Como usuario administrador edito un post dejando titulo vacio y una descripcion de un parrafo | Se utilizan el método faker.lorem.paragraph() para la descripción  |
+| E66 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por uno mayor a 255 caracteres | Se utilizan el método faker.random.alphaNumeric(256) para generar nombre  |
+| E67 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por un palabra menor a 255 caracteres| Se utilizan el método faker.random.word() para generar nombre  |
+| E68 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, guardar cambios y verificar que se haya guardado                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
+| E69 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, actualizar la página y verificar que no hayan cambios                        | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
+| E70 | Iniciar sesión como administrador, ir a perfil y cambiar la biografia con menos de 200 caracteres, guardar cambios y verificar que se haya guardado       | Se utiliza el faker.lorem.words(10) generado por faker como campo user-bio                                |        
+| E71 | Iniciar sesión como administrador, ir a perfil y cambiar la biografia con más de 200 caracteres, intentar guardar cambios y comprobar el error            | Se utiliza el faker.lorem.words(30) generado por faker como campo user-bio                                |
+| E72 | Iniciar sesión como administrador, ir a perfil y cambiar la contraseña por una de menos de 10 caracteres, intentar guardar cambios y comprobar el error   | Se utiliza el faker.word.adjective(5) generado por faker como campo user-password                            |
+| E73 | Iniciar sesión como administrador, ir a perfil y cambiar el correo por un dato invalido comprobando el error.                                             | Se utiliza el faker.lorem.word() generado por faker como campo user-email                              |
+| E74 | Iniciar sesión como administrador, ir al perfil y cambiar la locación por un dato con más de 200 caracteres, comprobar el error.                          | Se utiliza el faker.lorem.words(30)  generado por faker como campo user-location                           |
+| E75 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el faker.datatype.number({min:1000000000, max:10000000000}) generado por faker como campo user-password                              |
+| E76 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el faker.lorem.word() generado por faker como campo user-website                            |
+| E77 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
+| E78 | tag | 
+| E79 | tag | 
+| E80 | tag | 
+| E81 | tag | 
+| E82 | tag | 
+| E83 | tag | 
+| E84 | tag |  
+| E85 | tag | 
