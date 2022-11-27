@@ -59,16 +59,16 @@ const title = faker.name.jobTitle()
 | E44 | Iniciar sesión como administrador, ir al administrador de navegación secundaria y agregar un menú con un label de al menos 500 carácteres de largo        | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por faker                      |
 | E45 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario con url tipo correo                             | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por faker                           |
 | E46 | Iniciar sesión como administrador, ir al administrador general y cambiamos el metadatos de titulo y descripción en metatitle.                             | Se utiliza como titulo del meta el campo "name" y como descripción el campo "short_description"  de las compañias generadas por faker |
-| E47 | |
-| E48 | |
-| E49 | |
-| E50 | |
-| E51 | |
-| E52 | |
-| E53 | |
-| E54 | |
-| E55 | |
-| E56 | |
+| E47 | Iniciar sesión como administrador, agregar boletin, indicar nombre menor a 191 caracteres,, decripción y crear | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description"  |
+| E48 | Iniciar sesión como administrador, agregar boletin, indicar nombre, decripción y cancelar | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
+| E49 | Iniciar sesión como administrador, agregar boletin, indicar nombre mayor a 191 caracteres, decripción y crear | Se utiliza el titulo de una sentence generado por faker con 192 caracteres para el campo "title" y paragraph generado por faker para el campo "description" |
+| E50 | Iniciar sesión como administrador, editar un newsletter, indicar nombre menor a 191 caracteres y lo publico | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
+| E51 | Iniciar sesión como administrador, editar un newsletter, indicar nombre mayor a 191 caracteres y lo publico | Se utiliza el titulo de una sentence generado por faker con 192 caracteres para el campo "title" y paragraph generado por faker para el campo "description" |
+| E52 | Iniciar sesión como administrador, crear una pagina, insertar titulo menor a 255 caracteres, descripcion, publicar ahora mismo | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
+| E53 | Iniciar sesión como administrador, crear una pagina, insertar titulo, descripcion y cancelar | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
+| E54 | Iniciar sesión como administrador, crear una pagina, insertar titulo mayor a 255 caracteres, descripcion, publicar ahora mismo | Se utiliza el titulo de una sentence generado por faker con 256 caracteres para el campo "title" y paragraph generado por faker para el campo "description" |
+| E55 | Iniciar sesión como administrador, editar una pagina, insertar titulo menor a 255 caracteres y la publico | Se utiliza el titulo de un jobTitle generado por faker para el campo "title" y paragraph generado por faker para el campo "description" |
+| E56 | Iniciar sesión como administrador, editar una pagina, insertar titulo mayor a 255 caracteres y la publico | Se utiliza el titulo de una sentence generado por faker con 256 caracteres para el campo "title" y paragraph generado por faker para el campo "description"  |
 | E57 | post |
 | E58 | post |
 | E59 | post |
