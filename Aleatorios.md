@@ -49,16 +49,37 @@ const title = faker.name.jobTitle()
 
 | ID  | Escenarios de prueba                                                                                                                                      | Generación de datos                                                                                                                    |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| E81 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por un titulo del website, verificar el cambio en la página principal. | Se utiliza el titulo de un website generado por faker campo "name"                                                                    |
-| E82 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por uno de al menos 500 caracteres de largo                            | Se utiliza como contenido la descripción de la compañia generado por faker                                                            |
-| E83 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal.                                                 | Se utiliza como label del menú el campo "name" y como url el campo "url" de  la información generada por faker                        |
-| E84 | Iniciar sesión como administrador, ir al administrador general y cambiar o agregar el titulo al twitter card                                              | Se utiliza como titulo el "name" de companies y como descripción "short_description" de companies generadas por faker                 |
-| E85 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal con url tipo correo                              | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por faker                           |
-| E86 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú con un label de al menos 500 carácteres de largo                   | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por faker                      |
-| E87 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario.                                                | Se utiliza como label del menú el campo "name" y como url el campo "url" de la compañias generadas por faker                          |
-| E88 | Iniciar sesión como administrador, ir al administrador de navegación secundaria y agregar un menú con un label de al menos 500 carácteres de largo        | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por faker                      |
-| E89 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario con url tipo correo                             | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por faker                           |
-| E90 | Iniciar sesión como administrador, ir al administrador general y cambiamos el metadatos de titulo y descripción en metatitle.                             | Se utiliza como titulo del meta el campo "name" y como descripción el campo "short_description"  de las compañias generadas por faker |
+| E37 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por un titulo del website, verificar el cambio en la página principal. | Se utiliza el titulo de un website generado por faker campo "name"                                                                    |
+| E38 | Iniciar sesión como administrador, ir al administrador general y cambiar el titulo por uno de al menos 500 caracteres de largo                            | Se utiliza como contenido la descripción de la compañia generado por faker                                                            |
+| E39 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal.                                                 | Se utiliza como label del menú el campo "name" y como url el campo "url" de  la información generada por faker                        |
+| E40 | Iniciar sesión como administrador, ir al administrador general y cambiar o agregar el titulo al twitter card                                              | Se utiliza como titulo el "name" de companies y como descripción "short_description" de companies generadas por faker                 |
+| E41 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú principal con url tipo correo                              | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por faker                           |
+| E42 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú con un label de al menos 500 carácteres de largo                   | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por faker                      |
+| E43 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario.                                                | Se utiliza como label del menú el campo "name" y como url el campo "url" de la compañias generadas por faker                          |
+| E44 | Iniciar sesión como administrador, ir al administrador de navegación secundaria y agregar un menú con un label de al menos 500 carácteres de largo        | Se utiliza como label la descripción de la compañia del campo "description" de las compañias generadas por faker                      |
+| E45 | Iniciar sesión como administrador, ir al administrador de navegación y agregar un menú al menú secundario con url tipo correo                             | Se utiliza como label el campo "name" y como campo url el campo "email" de los usuarios generados por faker                           |
+| E46 | Iniciar sesión como administrador, ir al administrador general y cambiamos el metadatos de titulo y descripción en metatitle.                             | Se utiliza como titulo del meta el campo "name" y como descripción el campo "short_description"  de las compañias generadas por faker |
+| E47 | |
+| E48 | |
+| E49 | |
+| E50 | |
+| E51 | |
+| E52 | |
+| E53 | |
+| E54 | |
+| E55 | |
+| E56 | |
+| E57 | post |
+| E58 | post |
+| E59 | post |
+| E60 | post |
+| E61 | post |
+| E62 | post |
+| E63 | post |
+| E64 | post |
+| E65 | post |
+| E66 | post |
+| E67 | post |
 | E91 | Como usuario administrador creo un post con un titulo y descripción con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
 | E92 | Como usuario administrador edito un post publicado con titulo menor a 255 caracteres | Se utilizan los metodos faker.name.jobTitle() para generar titulo y faker.lorem.paragraph() para la descripción  |
 | E93 | Como usuario administrador creo un post con un titulo mayor a 255 caracteres | Se utilizan los metodos faker.lorem.sentence(100) para generar titulo y faker.lorem.paragraph() para la descripción  |
