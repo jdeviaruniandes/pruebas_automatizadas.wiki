@@ -87,3 +87,8 @@ const user = users[Math.floor(Math.random() * users.length)];
 | E113 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el number generado por el API como campo user-password                              |
 | E114 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el user_name generado por el API como campo user-website                            |
 | E115 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el user_name generado por el API como campo user-name                               |
+| E116 | tag |
+| E117 | tag |
+| E118 | tag |
+| E119 | tag |
+| E120 | tag |
