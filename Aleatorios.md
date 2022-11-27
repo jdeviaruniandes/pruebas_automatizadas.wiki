@@ -90,7 +90,7 @@ const title = faker.name.jobTitle()
 | E75 | Iniciar sesión como administrador, ir al perfil y cambiar la contraseña por un dato numerico de 10 caracteres, comprobar el error.                        | Se utiliza el faker.datatype.number({min:1000000000, max:10000000000}) generado por faker como campo user-password                              |
 | E76 | Iniciar sesión como administrador, ir al perfil y cambiar la la página web por un dato no valido (no url), comprobar el error.                            | Se utiliza el faker.lorem.word() generado por faker como campo user-website                            |
 | E77 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre con un dato de 200 caracteres, verifico el error.                             | Se utiliza el faker.lorem.word() generado por faker como campo user-name                               |
-| E78 | tag | 
+| E78 | Como usuario administrador creo un Tag con description datos menores a 255 | se utiliza aker.name.jobTitle() y faker.name.jobType() para generar titulo y descripción respectivamente |
 | E79 | tag | 
 | E80 | tag | 
 | E81 | tag | 
