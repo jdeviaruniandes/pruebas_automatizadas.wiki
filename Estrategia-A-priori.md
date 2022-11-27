@@ -51,12 +51,12 @@ const user = users[Math.floor(Math.random() * users.length)];
 | E18 | Iniciar sesión como administrador, crear una pagina, insertar titulo mayor a 255 caracteres, descripcion, publicar ahora mismo | Se utiliza el title_large generado **page_newsletter.json**  como campo title_large |
 | E19 | Iniciar sesión como administrador, editar una pagina, insertar titulo menor a 255 caracteres y la publico | Se utiliza el title_short generado **page_newsletter.json**  como campo title_short |
 | E20 | Iniciar sesión como administrador, editar una pagina, insertar titulo mayor a 255 caracteres y la publico | Se utiliza el title_large generado **page_newsletter.json**  como campo title_large |
-| E21 | post  | |
-| E22 | post  | |
-| E23 | post  | |
-| E24 | post  | |
-| E25 | post  | |
-| E26 | post  | |
+| E21 | Como usuario administrador creo un post con un titulo y descripción con titulo menor a 255 caracteres| Se utiliza title y description ambos datos generados de **post.json** para titulo y descripción respectivamente|
+| E22 | Como usuario administrador creo un post con un titulo mayor a 255 caracteres | Se utiliza long_text el cual es recortado tomando 256 caracteres y description de **post.json** para titulo y descripción respectivamente|
+| E23 | Como usuario administrador ingreso un titulo en formato con caracteres 'naughty' e intento publicar post | Se utiliza naughty y description del archivo **post.json** para titulo y descripción respectivamente |
+| E24 | Como usuario administrador ingreso un titulo vacio y una description 10 lineas e intento publicar post  | Se utiliza description de **post.json** para generar únicamente  descripción  |
+| E25 | Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por uno mayor a 255 caracteres|Se utiliza long_text de **post.json** y se recorta para tener un tamaño de 256 caracteres para ingresar nombre  |
+| E26 |Como usuario administrador filtro los post por publicacados por publicos y cambio nombre a la vista por un palabra menor a 255 caracteres  | Se utiliza title de **post.json** para generar un nombre|
 | E27 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, guardar cambios y verificar que se haya guardado                             | Se utiliza el user_name generado **profile.json**  como campo user-name                               |
 | E28 | Iniciar sesión como administrador, ir a perfil e intentar cambiar el nombre, actualizar la página y verificar que no hayan cambios                        | Se utiliza el user_name generado **profile.json**  como campo user-name                               |
 | E29 | Iniciar sesión como administrador, ir a perfil y cambiar la biografia con menos de 200 caracteres, guardar cambios y verificar que se haya guardado       | Se utiliza el bio_short generado **profile.json**  como campo user-bio                          |        
